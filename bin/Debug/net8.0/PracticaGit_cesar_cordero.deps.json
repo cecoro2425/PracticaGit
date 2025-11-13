@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PracticaGit_cesar_cordero/1.0.0": {
+        "runtime": {
+          "PracticaGit_cesar_cordero.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PracticaGit_cesar_cordero/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\bin\Debug\net8.0\PracticaGit_cesar_cordero.exe
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\bin\Debug\net8.0\PracticaGit_cesar_cordero.deps.json
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\bin\Debug\net8.0\PracticaGit_cesar_cordero.runtimeconfig.json
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\bin\Debug\net8.0\PracticaGit_cesar_cordero.dll
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\bin\Debug\net8.0\PracticaGit_cesar_cordero.pdb
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.AssemblyInfoInputs.cache
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.AssemblyInfo.cs
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.csproj.CoreCompileInputs.cache
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.dll
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\refint\PracticaGit_cesar_cordero.dll
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.pdb
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\PracticaGit_cesar_cordero.genruntimeconfig.cache
+C:\Users\cesar\source\repos\PracticaGit_cesar_cordero\PracticaGit_cesar_cordero\obj\Debug\net8.0\ref\PracticaGit_cesar_cordero.dll
